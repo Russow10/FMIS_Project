@@ -1,0 +1,64 @@
+section,item,value,extra
+ADF,FII_level_t,-3.5,p=0.12
+ADF,FII_diff_t,-11.48,p=0.00
+ADF,DI_level_t,0.96,p=0.99
+ADF,DI_diff_t,-12.17,p=0.00
+ADF,GDP_level_t,-2.36,p=0.15
+ADF,GDP_diff_t,-10.77,p=0.00
+ADF,IR_level_t,-1.58,p=0.48
+ADF,IR_diff_t,-10.78,p=0.00
+ADF,GP_level_t,-0.21,p=0.93
+ADF,GP_diff_t,-10.94,p=0.00
+ADF,ER_level_t,-0.19,p=0.93
+ADF,ER_diff_t,-8.37,p=0.00
+ADF,INF_level_t,-3.49,p=0.11
+ADF,INF_diff_t,-13.29,p=0.00
+ADF,NIFTY_level_t,-1.15,p=0.69
+ADF,NIFTY_diff_t,-11.13,p=0.00
+VIF,Disposable_income,1.22,
+VIF,ER,1.54,
+VIF,FII,2.08,
+VIF,Interest_rates,1.77,
+VIF,Economic_growth,1.06,
+VIF,Govt_policies,1.71,
+VIF,Inflation,1.68,
+Residuals,Serial_correlation_p,0.13,
+Residuals,Jarque_Bera_stat,2.83,p=0.92
+Residuals,Heteroskedasticity_p,0.78,
+Residuals,Ramsey_RESET_p,0.53,
+Johansen_Trace,r=0,184.89,"cv=159.52, p=0.00"
+Johansen_Trace,r<=1,129.7,"cv=125.61, p=0.02"
+Johansen_Trace,r<=2,76.71,"cv=95.753, p=0.48"
+Johansen_MaxEig,r=0,55.18,"cv=52.36, p=0.02"
+Johansen_MaxEig,r=1,52.98,"cv=46.23, p=0.00"
+Johansen_MaxEig,r=2,22.48,"cv=40.07, p=0.89"
+Lag_Selection,Lag1_AIC,1.64,Lag8_AIC=1.43
+Lag_Selection,Lag1_SC,3.39,
+Lag_Selection,Lag1_HQ,2.35,
+VECM,ECM(-1),-1.17,"se=0.12, t=-9.17, p=0.00"
+VECM,NIFTY(-1),0.19,"se=0.09, t=2.14, p=0.03"
+VECM,DI(-1),1.12,"se=3.19, t=3.52, p=0.00"
+VECM,FII(-1),2.34,"se=5.13, t=4.56, p=0.00"
+VECM,GDP(-1),0.02,"se=0.01, t=2.65, p=0.01"
+VECM,GP(-1),-0.03,"se=0.01, t=-2.48, p=0.01"
+VECM,IR(-1),-0.03,"se=0.01, t=-2.06, p=0.04"
+VECM,ER(-1),-1.1,"se=0.28, t=-3.91, p=0.00"
+VECM,INF(-1),-0.01,"se=0.01, t=-2.43, p=0.01"
+VECM,C,-0.01,"se=0.01, t=-1.22, p=0.22"
+VECM,Adj_R2,0.6,
+Granger_ChiSq,DI,12.46,"df=1, p=0.0004"
+Granger_ChiSq,ER,15.31,"df=1, p=0.0001"
+Granger_ChiSq,FII,20.78,"df=1, p=0.0000"
+Granger_ChiSq,IR,4.25,"df=1, p=0.0391"
+Granger_ChiSq,GDP,6.95,"df=1, p=0.0084"
+Granger_ChiSq,GP,6.21,"df=1, p=0.0127"
+Granger_ChiSq,INF,6.18,"df=1, p=0.0129"
+Granger_ChiSq,All,46.03,"df=7, p=0.0000"
+VDC_P10,NIFTY,83.7,
+VDC_P10,DI,1.1,
+VDC_P10,ER,0.75,
+VDC_P10,GDP,6.92,
+VDC_P10,GP,0.8,
+VDC_P10,INF,4.34,
+VDC_P10,IR,0.28,
+VDC_P10,FII,2.06,

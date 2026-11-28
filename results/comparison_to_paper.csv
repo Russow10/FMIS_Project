@@ -1,0 +1,47 @@
+category,item,paper_value,replicated_value,same_conclusion,note
+ADF Unit Root (Level / Diff),FII (LFII),-3.50 (p=0.12) / -11.48 (p=0.00),-0.56 (p=0.88) / -4.15 (p=0.00),Yes,Both I(1) at 5%
+ADF Unit Root (Level / Diff),Disposable Income (LDI),0.96 (p=0.99) / -12.17 (p=0.00),-1.11 (p=0.71) / -1.70 (p=0.43),No,Replicated status: Higher/Mixed (interpolated/proxy dynamics)
+ADF Unit Root (Level / Diff),GDP (LGDP),-2.36 (p=0.15) / -10.77 (p=0.00),-0.45 (p=0.90) / -1.67 (p=0.45),No,Replicated status: Higher/Mixed (interpolated/proxy dynamics)
+ADF Unit Root (Level / Diff),Interest Rate (LITR),-1.58 (p=0.48) / -10.78 (p=0.00),-2.93 (p=0.04) / -7.90 (p=0.00),No,Replicated status: I(0) (interpolated/proxy dynamics)
+ADF Unit Root (Level / Diff),Government Policies (LGP),-0.21 (p=0.93) / -10.94 (p=0.00),-0.87 (p=0.80) / -10.79 (p=0.00),Yes,Both I(1) at 5%
+ADF Unit Root (Level / Diff),Exchange Rate (LER),-0.19 (p=0.93) / -8.37 (p=0.00),-0.91 (p=0.78) / -6.15 (p=0.00),Yes,Both I(1) at 5%
+ADF Unit Root (Level / Diff),Inflation (LINR),-3.49 (p=0.11) / -13.29 (p=0.00),-1.59 (p=0.49) / -2.00 (p=0.29),No,Replicated status: Higher/Mixed (interpolated/proxy dynamics)
+ADF Unit Root (Level / Diff),Stock Prices (LNSE),-1.15 (p=0.69) / -11.13 (p=0.00),-0.37 (p=0.92) / -7.11 (p=0.00),Yes,Both I(1) at 5%
+Multicollinearity (VIF),Disposable Income (LDI),1.22,486.25,No,Severe collinearity from trending interpolated/price levels; paper VIFs <2.1 cannot be reproduced
+Multicollinearity (VIF),Exchange Rate (LER),1.54,17.02,No,Severe collinearity from trending interpolated/price levels; paper VIFs <2.1 cannot be reproduced
+Multicollinearity (VIF),FII (LFII),2.08,3.38,Yes,Moderate VIF (<10) but still above paper
+Multicollinearity (VIF),Interest Rate (LITR),1.77,6.99,Yes,Moderate VIF (<10) but still above paper
+Multicollinearity (VIF),GDP (LGDP),1.06,315.24,No,Severe collinearity from trending interpolated/price levels; paper VIFs <2.1 cannot be reproduced
+Multicollinearity (VIF),Government Policies (LGP),1.71,7.66,Yes,Moderate VIF (<10) but still above paper
+Multicollinearity (VIF),Inflation (LINR),1.68,108.38,No,Severe collinearity from trending interpolated/price levels; paper VIFs <2.1 cannot be reproduced
+VAR Lag Selection,Chosen Lag (AIC vs BIC),"Lag 1 (claimed AIC=1.64, SC=3.39)",BIC/HQ: Lag 2 (-71.41); AIC: Lag 8 (-77.11),No,"Paper text claims AIC chose lag 1, even though paper Table 6 had lowest AIC at lag 8"
+Johansen Cointegration,Trace Test Rank (5%),"Rank 2 (r=0: 184.89, r<=1: 129.70, r<=2: 76.71)","Rank 4 at BIC Lag 2 (r=0: 239.57, r<=1: 154.83, r<=2: 100.90)",No,Trace rejects r<=2 and r<=3 in 8-variable trending system
+Johansen Cointegration,Max-Eigenvalue Rank (5%),"Rank 2 (r=0: 55.18, r=1: 52.98, r=2: 22.48)","Rank 2 at BIC Lag 2 (r=0: 84.73, r=1: 53.93, r=2: 29.06)",Yes,Max-eigenvalue test agrees on 2 cointegrating vectors
+VECM Equilibrium,ECM(-1) Adjustment Speed,-1.17 (p=0.00),-0.121 (p=0.001),Yes,Error correction term in LNSE equation
+VECM Long-Run Sign,GDP (LGDP),+0.02 (Positive),6.171 (Positive),Yes,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+VECM Long-Run Sign,Disposable Income (LDI),+1.12 (Positive),-0.000 (Negative),No,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+VECM Long-Run Sign,FII (LFII),+2.34 (Positive),-0.891 (Negative),No,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+VECM Long-Run Sign,Interest Rate (LITR),-0.03 (Negative),-1.708 (Negative),Yes,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+VECM Long-Run Sign,Exchange Rate (LER),-1.10 (Negative),-3.777 (Negative),Yes,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+VECM Long-Run Sign,Government Policies (LGP),-0.03 (Negative),-9.231 (Negative),Yes,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+VECM Long-Run Sign,Inflation (LINR),-0.01 (Negative),-2.015 (Negative),Yes,"Normalized on LNSE in Cointegrating Vector 1 (BIC Lag 2, Rank 2)"
+Residual Diagnostics,Serial Correlation p-value,0.13,p=0.0063,No,Pass at 5% if p > 0.05
+Residual Diagnostics,Jarque-Bera Normality p-value,0.92 (JB=2.83),p=0.6530,Yes,Pass at 5% if p > 0.05
+Residual Diagnostics,Heteroskedasticity p-value,0.78,p=0.7819,Yes,Pass at 5% if p > 0.05
+Residual Diagnostics,Ramsey RESET p-value,0.53,p=0.4199,Yes,Pass at 5% if p > 0.05
+Granger Causality -> LNSE,Disposable Income (LDI),12.46 (p=0.0004),1.20 (p=0.3013),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,Exchange Rate (LER),15.31 (p=0.0001),0.26 (p=0.7742),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,FII (LFII),20.78 (p=0.0000),2.12 (p=0.1212),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,Interest Rate (LITR),4.25 (p=0.0391),0.88 (p=0.4149),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,GDP (LGDP),6.95 (p=0.0084),1.97 (p=0.1404),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,Government Policies (LGP),6.21 (p=0.0127),1.03 (p=0.3578),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,Inflation (LINR),6.18 (p=0.0129),2.55 (p=0.0789),No,VECM Granger predictive precedence test
+Granger Causality -> LNSE,Joint All 7 Variables,46.03 (p=0.0000),1.23 (p=0.2443),No,VECM Granger predictive precedence test
+FEVD Share at Period 10 (%),NIFTY (LNSE),83.70%,88.21%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),Disposable Income (LDI),1.10%,2.54%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),Exchange Rate (LER),0.75%,0.67%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),GDP (LGDP),6.92%,0.13%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),Government Policies (LGP),0.80%,1.51%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),Inflation (LINR),4.34%,3.04%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),Interest Rate (LITR),0.28%,0.16%,Yes,NIFTY-first Cholesky ordering
+FEVD Share at Period 10 (%),FII (LFII),2.06%,3.73%,Yes,NIFTY-first Cholesky ordering

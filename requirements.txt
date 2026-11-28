@@ -1,0 +1,10 @@
+# Requirements for Replicating and Extending Keswani, Puri & Jha (2024) on Indian Macro Data
+# Tested for Python 3.14.10 (local environment) and compatible with Google Colab
+pandas>=2.2.3
+numpy>=2.1.0
+scipy>=1.14.1
+statsmodels>=0.14.4
+matplotlib>=3.9.2
+seaborn>=0.13.2
+jupyter>=1.1.1
+ipykernel>=6.29.5

@@ -1,0 +1,9 @@
+paper_var,description,source_column,type,interpolated,sample_window,n_obs
+LNSE,Log NIFTY 50 month-end close,np.log(nifty50_nse_close),Observed (NSE official close),No,2009-04 to 2025-03,192
+LER,Log USD/INR monthly average exchange rate,ln_usdinr_avg,Observed (Fed H.10 DEXINUS),No,2009-04 to 2025-03,192
+LITR,Log interest rate (call money rate % p.a.),ln_call_money_pct_pa,Proxy (RBI Handbook call money),No,2009-04 to 2025-03,192
+LINR,Log inflation index (CPI-IW 2001=100 linked),ln_cpi_iw_2001,Proxy (Labour Bureau CPI-IW),No,2009-04 to 2025-03,192
+LFII,Log FII gross equity purchases (INR crore),ln_fii_gross_buy_inr_crore,Proxy (gross buy; net FII <= 0 in 94/192 months),No,2009-04 to 2025-03,192
+LGDP,Log real GDP constant INR (annual rate),ln_gdp_real_annual_rate_constant_inr_interp,Interpolated proxy (World Bank WDI annual),Yes (linear across FY midpoints),2009-04 to 2025-03,192
+LDI,Log household gross disposable income (INR crore),ln_household_gdi_inr_crore_allocated,Interpolated proxy (MoSPI annual GDI),Yes (monthly allocation; Oct 2024-Mar 2025 extrapolated),2009-04 to 2025-03,192
+LGP,Log government policy (large domestic CIT %),ln_large_domestic_cit_pct,"Statutory tax proxy (Finance Bill; 6 values, 5 changes)",Step function,2009-04 to 2025-03,192
