@@ -1,0 +1,7 @@
+test,scope,sample_window,n_obs,statistic,p_val,pass_5pct
+Breusch-Godfrey Serial Correlation (lags=2),Single-Eq ECM (LNSE),2009-04 to 2025-03,190,6.488885179219706,0.038990291894962156,False
+Jarque-Bera Normality,Single-Eq ECM (LNSE),2009-04 to 2025-03,190,146.43654260064926,1.5911414877624172e-32,False
+ARCH-LM Heteroskedasticity (lags=2),Single-Eq ECM (LNSE),2009-04 to 2025-03,190,0.06272103975739896,0.9691261208560394,True
+Ramsey RESET Nonlinearity (power=2),Single-Eq ECM (LNSE),2009-04 to 2025-03,190,0.38693860303251976,0.534708961853224,True
+VECM Multivariate Portmanteau Whiteness (nlags=4),Full 8-Var VECM System,2009-04 to 2025-03,190,269.00143370503,7.9333155243352e-06,False
+VECM Multivariate Jarque-Bera Normality,Full 8-Var VECM System,2009-04 to 2025-03,190,51011.776540884115,0.0,False

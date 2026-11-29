@@ -1,0 +1,13 @@
+metric,window_2009_2019,window_2009_2025
+BIC Selected Lag,2,2
+"Johansen Trace Rank (5%, det=0)",4,3
+"Johansen Max-Eig Rank (5%, det=0)",2,2
+VECM Elasticity: LGDP,+6.171 (p=0.0000),+0.116 (p=0.5767)
+VECM Elasticity: LER,-3.777 (p=0.0171),+0.409 (p=0.3383)
+VECM Elasticity: LGP,-9.231 (p=0.0012),-0.233 (p=0.5315)
+VECM Granger Significant (of 7),0/7 (joint p=0.2443),2/7 (joint p=0.0108)
+ECM Breusch-Godfrey Serial Corr.,p=0.0063,p=0.0390
+ECM Jarque-Bera Normality,p=0.6530,p=0.0000
+ECM ARCH-LM Heteroskedasticity,p=0.7819,p=0.9691
+FEVD P10 LNSE Own Share (NIFTY First),88.21%,72.92%
+FEVD P10 LNSE Own Share (NIFTY Last),58.08%,38.89%
