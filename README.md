@@ -64,6 +64,10 @@ FMIS_Project/
 * **Sources:** NSE official index history (`LNSE`), Federal Reserve H.10 `DEXINUS` (`LER`), RBI Handbook call money & repo rates (`LITR`, `LREPO`), Labour Bureau linked CPI-IW (`LINR`), Moneycontrol cash-segment FII flows (`LFII`, `fii_net_pct_mcap`), World Bank WDI annual GDP (`LGDP`), MoSPI annual household GDI (`LDI`) and monthly IIP (`LIIP`), and Finance Bill corporate tax memoranda (`LGP`).
 * **Known Limits:** `LGDP` and `LDI` are linearly interpolated from annual series (causing high lag-1 autocorrelation and severe level VIFs); `LGP` is a discrete step proxy (5 changes in 16 years); `LFII` uses gross equity purchases because net FII flows are non-positive in 94 of 192 months; national accounts reflect revised vintages rather than real-time releases; and raw source snapshots exist only for the 26 legacy columns.
 
+## License
+
+Code and write-up are released under the MIT License (see `LICENSE`). Data remain subject to the terms of their original sources (NSE, Federal Reserve, RBI, Labour Bureau, World Bank, MoSPI, Moneycontrol and others).
+
 ## Scope of Inference
 
 These results support long-run co-trending between Indian equity prices and macroeconomic aggregates during tranquil regimes (2009–2019) alongside strong contemporaneous net FII flow linkages. They **do not** establish structural causality (Granger tests measure predictive precedence only), stable time-invariant equilibrium parameters across crisis regimes (elasticities collapse once 2019–2025 is included), or out-of-sample monthly return predictability from lagged macro releases.
