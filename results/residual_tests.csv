@@ -1,5 +1,7 @@
-test,sample_window,n_obs,statistic,p_val,pass_5pct
-Breusch-Godfrey Serial Correlation (lags=2),2009-04 to 2019-03,118,10.128525668055019,0.006318567019029665,False
-Jarque-Bera Normality,2009-04 to 2019-03,118,0.8523749533050149,0.6529939095321414,True
-ARCH-LM Heteroskedasticity (lags=2),2009-04 to 2019-03,118,0.49214415250805077,0.7818658689315543,True
-Ramsey RESET Nonlinearity (power=2),2009-04 to 2019-03,118,0.6557651970370656,0.41987313927511094,True
+test,scope,sample_window,n_obs,statistic,p_val,pass_5pct
+Breusch-Godfrey Serial Correlation (lags=2),Single-Eq ECM (LNSE),2009-04 to 2019-03,118,10.128525668055019,0.006318567019029665,False
+Jarque-Bera Normality,Single-Eq ECM (LNSE),2009-04 to 2019-03,118,0.8523749533050149,0.6529939095321414,True
+ARCH-LM Heteroskedasticity (lags=2),Single-Eq ECM (LNSE),2009-04 to 2019-03,118,0.49214415250805077,0.7818658689315543,True
+Ramsey RESET Nonlinearity (power=2),Single-Eq ECM (LNSE),2009-04 to 2019-03,118,0.6557651970370656,0.41987313927511094,True
+VECM Multivariate Portmanteau Whiteness (nlags=4),Full 8-Var VECM System,2009-04 to 2019-03,118,244.9034395294614,0.00045948848913771485,False
+VECM Multivariate Jarque-Bera Normality,Full 8-Var VECM System,2009-04 to 2019-03,118,8698.29570297827,0.0,False

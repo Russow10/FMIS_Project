@@ -1,4 +1,4 @@
-Python: 3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]
+Python: 3.14.10 (3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)])
 pandas: 3.1.1
 numpy: 2.5.5
 scipy: 1.18.1

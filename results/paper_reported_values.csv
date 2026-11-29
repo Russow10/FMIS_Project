@@ -30,8 +30,8 @@ Johansen_Trace,r=0,184.89,"cv=159.52, p=0.00"
 Johansen_Trace,r<=1,129.7,"cv=125.61, p=0.02"
 Johansen_Trace,r<=2,76.71,"cv=95.753, p=0.48"
 Johansen_MaxEig,r=0,55.18,"cv=52.36, p=0.02"
-Johansen_MaxEig,r=1,52.98,"cv=46.23, p=0.00"
-Johansen_MaxEig,r=2,22.48,"cv=40.07, p=0.89"
+Johansen_MaxEig,r<=1,52.98,"cv=46.23, p=0.00"
+Johansen_MaxEig,r<=2,22.48,"cv=40.07, p=0.89"
 Lag_Selection,Lag1_AIC,1.64,Lag8_AIC=1.43
 Lag_Selection,Lag1_SC,3.39,
 Lag_Selection,Lag1_HQ,2.35,
